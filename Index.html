@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Appointment System</title>
+</head>
+<body>
+    <h2>
+        <center>Welcome to Clinic Appointment System</center>
+    </h2>
+
+    <!--Patients Information-->
+    <div style="background-color: rgba(255, 191, 229, 0.849);">
+        <h3>Patients Information</h3>
+        <p> Firstname: <input type="text" name = "name"> </p>
+        <p> Lastname: <input type="text" name = "lastname"></p>
+        <p>Gender: 
+            <select name="gender">
+                <option value=""> -- Select Gender --</option>
+                <option value="Male"> Male </option>
+                <option value="Female">Female</option>
+            </select
+        </p>
+        <p>Contact Number: <input type="text" name="Contact Number"> </p>
+    </div>
+
+    <!-- Appointment Details-->
+    <div style="background-color: rgba(255, 191, 229, 0.849);">
+        <h3>Appointment Details</h3>
+        <p>Doctor's Name: 
+            <select name="Doctor's Name">
+                <option value=""> -- Select Doctor --</option>
+                <option value="Dr.Tecson"> Dr. Tecson </option>
+                <option value="Dr.Albano">Dr. Albano</option>
+                <option value="Dr.Pusta"> Dr. Pusta </option>
+                <option value="Dr.Jamila">Dr. Jamila</option>
+                <option value="Dr.Hapay"> Dr. Hapay </option>
+                <option value="Dr.Rexter">Dr. Rexter</option>
+                <option value="Dr.Peppa" >Dr. Peppa</option>
+            </select
+            </p>
+        <p>Specialization: 
+            <select name="Specialization">
+                <option value=""> -- Select Specialization --</option>
+                <option value="Pediatrician"> Pediatrician </option>
+                <option value="Neurology">Neurology</option>
+                <option value="Dermatology"> Dermatology </option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Gastroenterology"> Gastroenterology </option>
+                <option value="Ocology">Ocology</option>
+            </select
+            </p>
+        <p>Appointment Date: <input type="date" name = "date"></p>
+        <p>Appointment Time: <input type="time" name = "time"></p>
+        <p>Reason for Appointment: <textarea name="reason"
+            rows="4" cols="50"> </textarea></p>
+    </div>
+    <center> <button type="Submit">Submit</button></center>
+
+    <!--Personnel Input Section-->
+    <h2> 
+        <center> Personnel Input Section </center>
+    </h2>
+    <div style="background-color:rgba(255, 191, 229, 0.849);">
+        <h3> Doctor Department Information</h3>
+        <p>Doctor's Firstname: <input type="text"
+        name="doctor_firstname"></p>
+        <p>Doctor's Lastname: <input type="text"
+        name="doctor_lastname"></p>
+        <p>Doctor's Specialization: <input type="text"
+        name="doctor_specialization"></p>
+    </div>
+    <center> <button type="Submit">Submit</button></center>
+
+</body>
+</html>
